@@ -20,14 +20,18 @@ Real-time whiteboard made with Next.JS and Socket.IO
 - Framer Motion
 - Socket.IO
 
+## Website
+
+https://cocreate-u1kb.onrender.com
+
 
 ## Installation
 
 ##  Getting Started
 
-git clone https://github.com/YOUR_USERNAME/cocreate-whiteboard.git
-cd COCREATE
-npm install
+git clone https://github.com/YOUR_USERNAME/cocreate-whiteboard.git  
+cd COCREATE  
+npm install  
 npm run dev 
 
 
