@@ -23,9 +23,25 @@ Real-time whiteboard made with Next.JS and Socket.IO
 
 ## Installation
 
-## 🚀 Getting Started
-```bash
+##  Getting Started
+
 git clone https://github.com/YOUR_USERNAME/cocreate-whiteboard.git
-cd cocreate-whiteboard
+cd COCREATE
 npm install
-npm run dev
+npm run dev 
+
+
+##  Install Nodemon
+
+npm install -g nodemon
+
+## Fix 'ts-node' Not Recognized Error
+
+npm install ts-node typescript --save-dev
+
+
+
+
+
+
+
